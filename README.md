@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# Trello Dummy – Task Manager App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A **Trello-style Task Management Web Application** built as part of an assignment. This app allows users to create, manage, and organize tasks across multiple boards with drag-and-drop functionality, filters, sorting, and persistent storage.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo & Repository
 
-### `npm start`
+* **GitHub Repository**: *([add your repo link here](https://github.com/Roopendra-TechSource/Trello-Like-_Task-Manager.git))*
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+* **React** (Create React App)
+* **JavaScript (ES6+)**
+* **Tailwind CSS** – UI styling
+* **react-beautiful-dnd** – Drag & Drop
+* **dayjs** – Date formatting
+* **LocalStorage** – Data persistence
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### ✅ Core Functionality
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* 3-column board layout:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+  * **To-Do**
+  * **In-Progress**
+  * **Completed**
+* Add, edit, and delete tasks using a modal
+* Drag & drop tasks between boards
+* Click task cards to edit details
 
-### `npm run eject`
+### 📋 Task Fields
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Each task includes:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* Title
+* Description
+* Priority (Low / Medium / High)
+* Due Date
+* Status
+* Created Timestamp
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 🔍 Filters & Sorting
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Filter by **Priority**
+* Filter by **Status**
+* Sort by:
 
-## Learn More
+  * Newest first
+  * Oldest first
+  * Closest due date
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🟡 Duplicate Handling
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+* If multiple tasks share the same title in the same board, a **Duplicate** badge is displayed.
 
-### Code Splitting
+### 💾 Data Handling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* Initial tasks loaded from a static `tasks.json`
+* All updates are persisted using **localStorage**
 
-### Analyzing the Bundle Size
+### 📱 Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+* Fully responsive UI for mobile, tablet, and desktop screens
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## ⚙️ Setup & Installation
 
-### Advanced Configuration
+### 1️⃣ Clone the repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+git clone <your-repo-url>
+cd trello_dummy
+```
 
-### Deployment
+### 2️⃣ Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+npm install
 
-### `npm run build` fails to minify
+### 3️⃣ Run the development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+npm start
+
+The app will run at: `http://localhost:3000`
+
+## 🌐 Deployment
+
+You can deploy this project using any of the following:
+
+### ▶ Netlify
+
+* Drag & drop the `build/` folder **or** connect GitHub repo easy to deploy.
+
+### ▶ Vercel
+
+### ▶ GitHub Pages
+
+* Use `gh-pages` or GitHub Actions
+
+
+
+## 🧠 Key Learnings
+
+* Managing complex state in React
+* Handling drag & drop interactions
+* Persisting data using localStorage
+* Building responsive layouts with Tailwind CSS
+* Implementing filters, sorting, and duplicate detection
+
+## 👤 Author
+
+**ROOPENDRA**
+Frontend Developer
+
+
+## 📄 License
+
+This project is created for assignment and learning purposes.
